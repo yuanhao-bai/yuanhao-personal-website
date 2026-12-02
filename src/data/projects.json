@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "slug": "slai-speech-research",
+      "title": "Speech Research at SLAI",
+      "subtitle": "Speech research and learning at the LIMA Center",
+      "status": "Ongoing · Deep Sight Program",
+      "period": "Nov 2026 — Present",
+      "repository": "",
+      "featured": true,
+      "homepage": true,
+      "badge": "Speech AI",
+      "cover": "",
+      "coverKind": "plain",
+      "coverAlt": "",
+      "coverCaption": "",
+      "figures": [],
+      "theme": "perception",
+      "summary": "Speech-focused research and learning at the LIMA Center, SLAI, through the Deep Sight Program.",
+      "motivation": "Exploring speech intelligence through research-oriented study.",
+      "problem": "Specific research questions are being developed during the program.",
+      "method": "Research-oriented study in speech AI; the project scope and methods are being developed.",
+      "hardware": [],
+      "software": [
+        "Speech AI"
+      ],
+      "results": "Joined the LIMA Center on November 30, 2026; currently studying in the Deep Sight Program and working on a speech project.",
+      "artifacts": []
+    },
+    {
       "slug": "autorole-tiny",
       "title": "AutoRole-Tiny",
       "subtitle": "Single-genome role differentiation for collective inference on MCU sensor swarms",
@@ -44,7 +71,7 @@
       "period": "Sep 2026 — Oct 2026",
       "repository": "",
       "featured": true,
-      "homepage": false,
+      "homepage": true,
       "badge": "AI Infrastructure",
       "cover": "/uploads/projects/npu-testbed-architecture.png",
       "coverKind": "image",
