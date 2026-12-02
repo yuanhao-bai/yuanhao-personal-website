@@ -20,7 +20,7 @@ const currentProjects = projectData.items.filter((project) => project.homepage);
     <h2>🔥 News</h2>
     <ul class="plain-list">
       {news.map((item) => (
-        <li><strong><time datetime={item.date}>{item.date.replaceAll('-', '.')}</time></strong> — {item.text}</li>
+        <li><strong><time datetime={item.date}>{item.date.replaceAll('-', '.')}</time></strong> — {item.parts.map((part) => part.href ? <a href={part.href} target="_blank" rel="noopener noreferrer">{part.text}</a> : part.text)}</li>
       ))}
     </ul>
   </section>

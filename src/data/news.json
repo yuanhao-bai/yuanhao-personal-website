@@ -1,26 +1,120 @@
 [
   {
     "date": "2026-11-30",
-    "text": "Joined the LIMA Center at SLAI and started the Deep Sight Program."
+    "parts": [
+      {
+        "text": "Joined the LIMA Center at ",
+        "href": ""
+      },
+      {
+        "text": "SLAI",
+        "href": "https://www.slai.edu.cn/en"
+      },
+      {
+        "text": " and started the ",
+        "href": ""
+      },
+      {
+        "text": "Deep Sight Program",
+        "href": "https://www.slai.edu.cn/zh-hans/article/667"
+      },
+      {
+        "text": ".",
+        "href": ""
+      }
+    ]
   },
   {
     "date": "2026-09",
-    "text": "Joined a Huawei\u2013University of Macau joint research project on efficient NPU inference."
+    "parts": [
+      {
+        "text": "Joined a ",
+        "href": ""
+      },
+      {
+        "text": "Huawei",
+        "href": "https://www.huawei.com/"
+      },
+      {
+        "text": "–",
+        "href": ""
+      },
+      {
+        "text": "University of Macau",
+        "href": "https://www.um.edu.mo/"
+      },
+      {
+        "text": " joint research project on efficient NPU inference.",
+        "href": ""
+      }
+    ]
   },
   {
     "date": "2026-07",
-    "text": "Joined ATOMIC Lab at HKUST(GZ) as a Research Assistant, working on distributed TinyML."
+    "parts": [
+      {
+        "text": "Joined ",
+        "href": ""
+      },
+      {
+        "text": "ATOMIC Lab",
+        "href": "https://atomic.hkust-gz.edu.cn/"
+      },
+      {
+        "text": " at ",
+        "href": ""
+      },
+      {
+        "text": "HKUST(GZ)",
+        "href": "https://www.hkust-gz.edu.cn/"
+      },
+      {
+        "text": " as a Research Assistant, working on distributed TinyML.",
+        "href": ""
+      }
+    ]
   },
   {
     "date": "2026-06",
-    "text": "Completed FireGuard with an Excellent rating under the National Undergraduate Innovation and Entrepreneurship Training Program."
+    "parts": [
+      {
+        "text": "Completed FireGuard with an Excellent rating under the National Undergraduate Innovation and Entrepreneurship Training Program.",
+        "href": ""
+      }
+    ]
   },
   {
     "date": "2026-05",
-    "text": "Won First Prize in the Central South University Virtual Simulation Design Competition."
+    "parts": [
+      {
+        "text": "Won First Prize in the ",
+        "href": ""
+      },
+      {
+        "text": "Central South University",
+        "href": "https://www.csu.edu.cn/"
+      },
+      {
+        "text": " Virtual Simulation Design Competition.",
+        "href": ""
+      }
+    ]
   },
   {
     "date": "2025-03",
-    "text": "Started FireGuard at AIFMWS Lab, Central South University."
+    "parts": [
+      {
+        "text": "Started FireGuard at AIFMWS Lab, ",
+        "href": ""
+      },
+      {
+        "text": "Central South University",
+        "href": "https://www.csu.edu.cn/"
+      },
+      {
+        "text": ".",
+        "href": ""
+      }
+    ]
   }
 ]
