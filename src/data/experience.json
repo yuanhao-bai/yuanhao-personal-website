@@ -1,7 +1,22 @@
 {
   "research": [
     {
-      "period": "Sep 2026 – Present",
+      "period": "Nov 30, 2026 – Present",
+      "title": "Deep Sight Program Participant",
+      "institution": "LIMA Center, SLAI",
+      "url": "https://www.slai.edu.cn/en",
+      "location": "Shenzhen, China",
+      "focus": "Studying in the Deep Sight Program at the Center for Language, Intelligence and Machines (LIMA), whose research spans speech large language models, speech brain–computer interfaces, and brain-inspired auditory intelligence.",
+      "logoClass": "slai-logo",
+      "logos": [
+        {
+          "src": "/slai-logo.png",
+          "alt": "SLAI logo"
+        }
+      ]
+    },
+    {
+      "period": "Sep 2026 – Oct 2026",
       "title": "AI Infrastructure Research Contributor",
       "institution": "Huawei–University of Macau Joint Research Project",
       "location": "Macao, China",

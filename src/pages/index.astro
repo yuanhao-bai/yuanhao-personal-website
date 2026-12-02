@@ -36,7 +36,7 @@ const currentProjects = projectData.items.filter((project) => project.homepage);
           <div>
             <time>{item.period}</time>
             <h3>{item.title}</h3>
-            <p class="institution-name">{item.institution}</p>
+            <p class="institution-name">{'url' in item && item.url ? <a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a> : item.institution}</p>
             <p>{item.focus}</p>
           </div>
         </article>
@@ -55,7 +55,7 @@ const currentProjects = projectData.items.filter((project) => project.homepage);
           <div>
             <time>{item.period}</time>
             <h3>{item.title}</h3>
-            <p class="institution-name">{item.institution}</p>
+            <p class="institution-name">{'url' in item && item.url ? <a href={item.url} target="_blank" rel="noopener noreferrer">{item.institution}</a> : item.institution}</p>
             <p>{item.focus}</p>
           </div>
         </article>

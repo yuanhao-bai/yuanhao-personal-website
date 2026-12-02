@@ -1,182 +1,248 @@
 {
   "items": [
-  {
-    "slug": "autorole-tiny",
-    "title": "AutoRole-Tiny",
-    "subtitle": "Single-genome role differentiation for collective inference on MCU sensor swarms",
-    "status": "Active research · Manuscript in preparation",
-    "period": "Jul 2026 — Present",
-    "repository": "",
-    "featured": true,
-    "homepage": true,
-    "badge": "Distributed TinyML",
-    "cover": "/uploads/projects/autorole-tiny.png",
-    "coverKind": "image",
-    "coverAlt": "AutoRole-Tiny system architecture diagram",
-    "coverCaption": "",
-    "figures": [],
-    "theme": "distributed",
-    "summary": "A decentralized TinyML system that enables homogeneous nRF52840 nodes to adapt sensing, relay, reporting, and sleep roles from local observations.",
-    "motivation": "Homogeneous MCU swarms must adapt their responsibilities under changing sensing, communication, and energy conditions without centralized coordination.",
-    "problem": "How can a single compact policy produce complementary node roles while remaining deployable on resource-constrained hardware?",
-    "method": "Use fixed-size mailboxes and permutation-invariant neighbor aggregation, supported by a PyTorch-to-C++ INT8 deployment workflow.",
-    "hardware": ["nRF52840", "PPK2"],
-    "software": ["Zephyr RTOS", "Bluetooth Low Energy", "PyTorch", "C/C++", "INT8"],
-    "results": "Quantization consistency, latency, Flash/RAM use, and GPIO-triggered energy are being evaluated on physical nodes.",
-    "artifacts": ["SenSys 2027 manuscript in preparation"]
-  },
-  {
-    "slug": "efficient-npu-runtime",
-    "title": "Efficient NPU Inference Runtime",
-    "subtitle": "AI infrastructure for resource-constrained smart-glasses workloads",
-    "status": "Active research · Huawei–University of Macau Joint Research Project",
-    "period": "Sep 2026 — Present",
-    "repository": "",
-    "featured": true,
-    "homepage": true,
-    "badge": "AI Infrastructure",
-    "cover": "/uploads/projects/npu-testbed-architecture.png",
-    "coverKind": "image",
-    "coverAlt": "Real-time Ethos-U system architecture from the supplied testbed overview",
-    "coverCaption": "Ethos-U testbed architecture",
-    "figures": [],
-    "theme": "distributed",
-    "summary": "Runtime and deployment research spanning ONNX graph execution, NPU backend integration, tensor memory planning, scheduling, and end-to-end profiling.",
-    "motivation": "Wearable AI systems require useful models to run within tight memory, latency, and energy constraints.",
-    "problem": "How can model graphs be mapped, scheduled, and profiled efficiently across constrained NPU-backed smart-glasses platforms?",
-    "method": "Analyze ONNX execution, backend integration, tensor lifetimes, runtime scheduling, and system-level bottlenecks while supporting deployment and optimization work with University of Macau master's students.",
-    "hardware": ["NPU-enabled smart glasses"],
-    "software": ["ONNX", "NPU backend integration", "Tensor memory planning", "Runtime scheduling"],
-    "results": "Ongoing joint research on model deployment and systems optimization.",
-    "artifacts": ["Huawei–University of Macau joint research project"]
-  },
-  {
-    "slug": "fireguard",
-    "title": "FireGuard",
-    "subtitle": "Multimodal fire-risk early warning and intervention",
-    "status": "Completed research project · Patent accepted by CNIPA",
-    "period": "Mar 2025 — Jun 2026",
-    "repository": "",
-    "featured": true,
-    "homepage": false,
-    "badge": "Safety Systems",
-    "cover": "",
-    "coverKind": "plain",
-    "figures": [],
-    "theme": "safety",
-    "summary": "A Jetson Nano and ESP32 system for multimodal fire-risk detection and intervention in underground electric-vehicle charging environments.",
-    "motivation": "Early fire-risk signals are heterogeneous and difficult to identify reliably with a single sensing modality.",
-    "problem": "How can thermal and environmental signals be combined for timely edge-assisted warning and intervention?",
-    "method": "Fuse thermal, gas, and flame sensing in an edge-device architecture and evaluate distributed decisions through a hardware-in-the-loop testbed.",
-    "hardware": ["Jetson Nano", "ESP32", "Thermal camera", "Gas sensor", "Flame sensor"],
-    "software": ["Multimodal fusion", "Edge inference", "Hardware-in-the-loop testing"],
-    "results": "Completed with an Excellent rating under the National Undergraduate Innovation Program; produced a first-listed-inventor patent application.",
-    "artifacts": ["CNIPA invention patent application 202610514577.7"]
-  },
-  {
-    "slug": "driver-monitoring",
-    "title": "Multimodal Driver Fatigue and Distraction Monitoring",
-    "subtitle": "Multimodal driver-state understanding for transportation safety",
-    "status": "Active project · Patent accepted by CNIPA",
-    "period": "Jan 2026 — Present",
-    "repository": "",
-    "featured": true,
-    "homepage": false,
-    "badge": "Multimodal Sensing",
-    "cover": "",
-    "coverKind": "plain",
-    "figures": [],
-    "theme": "perception",
-    "summary": "A driver-state monitoring framework combining visual, audio and speech, and smoking-related gas or smoke cues.",
-    "motivation": "Fatigue and distraction manifest differently across drivers and operating conditions, making single-modality systems brittle.",
-    "problem": "How can heterogeneous in-cabin signals be verified over time and fused into practical graded warnings?",
-    "method": "Combine temporal verification, risk-score fusion, and graded warning logic across visual, audio, and environmental signals.",
-    "hardware": ["Camera", "Microphone", "Gas and smoke sensors"],
-    "software": ["Computer vision", "Audio sensing", "Temporal verification", "Risk-score fusion"],
-    "results": "Produced a Chinese invention patent application as second-listed co-inventor; fast pre-examination passed.",
-    "artifacts": ["CNIPA invention patent application 202611195180.2"]
-  },
-  {
-    "slug": "satom",
-    "title": "SAtom: Swarms as Tools for Object Manipulation",
-    "subtitle": "Collective virtual end-effectors for feedback-driven swarm control",
-    "status": "Submitted to IEEE ICRA 2027",
-    "period": "Jul 2026 — Present",
-    "repository": "",
-    "featured": true,
-    "homepage": true,
-    "badge": "Robot Swarms",
-    "cover": "/uploads/projects/satom-in-action.png",
-    "coverKind": "paper-action",
-    "coverAlt": "SAtom manuscript figure showing physical robot swarms performing manipulation tasks",
-    "coverCaption": "SAtom manuscript · physical trials",
-    "figures": [
-      {
-        "src": "/uploads/projects/satom-in-action.png",
-        "caption": "Fig. 1 · SAtom in action across physical manipulation tasks.",
-        "kind": "satom-action"
-      },
-      {
-        "src": "/uploads/projects/satom-system-overview.png",
-        "caption": "Fig. 2 · Offline CVEE design and online feedback-driven swarm execution.",
-        "kind": "satom-overview"
-      }
-    ],
-    "theme": "distributed",
-    "summary": "A swarm manipulation system using collective virtual end-effectors for feedback-driven foundation-model control.",
-    "motivation": "Robot swarms can act as reconfigurable physical tools for manipulation beyond the capability of individual agents.",
-    "problem": "How can a foundation model command a swarm while physical feedback maintains accurate manipulation?",
-    "method": "Construct collective virtual end-effectors and close the loop with physical feedback during object placement.",
-    "hardware": ["Robot swarm", "Physical testbed"],
-    "software": ["Foundation-model control", "Feedback control"],
-    "results": "Achieved 89.2% success and 10.4 mm mean placement error across 120 physical trials.",
-    "artifacts": ["IEEE ICRA 2027 submission"]
-  },
-  {
-    "slug": "rk3568-fastener-inspection",
-    "title": "RK3568 Edge Vision System for Oriented Fastener Inspection",
-    "subtitle": "INT8 oriented-object detection on an embedded edge platform",
-    "status": "Competition project",
-    "period": "Jul 2026",
-    "repository": "",
-    "featured": false,
-    "homepage": false,
-    "badge": "Edge Vision",
-    "cover": "",
-    "coverKind": "plain",
-    "figures": [],
-    "theme": "perception",
-    "summary": "A 13-class YOLOv8s-OBB inspection system deployed with INT8 RKNN inference on QSM368ZP-WF/RK3568.",
-    "motivation": "Industrial fastener inspection requires accurate orientation-aware detection under edge-computing constraints.",
-    "problem": "How can an oriented detector retain accuracy after conversion and quantization for RK3568 deployment?",
-    "method": "Build reproducible calibration, RKNN conversion, board testing, and log-audit tooling for deployment validation.",
-    "hardware": ["QSM368ZP-WF", "RK3568"],
-    "software": ["YOLOv8s-OBB", "RKNN", "INT8 inference"],
-    "results": "Achieved 99.1% mAP@50 and 94.7% mAP@50–95; audited hard cases across 20 inference logs.",
-    "artifacts": ["9th National Embedded Chip and System Design Competition"]
-  },
-  {
-    "slug": "llm-emergency-evacuation",
-    "title": "LLM-Augmented Multi-Agent Emergency Evacuation Simulation",
-    "subtitle": "Hazard-aware pedestrian decisions in EV charging garages",
-    "status": "Completed · First Prize",
-    "period": "Mar 2026 — May 2026",
-    "repository": "",
-    "featured": false,
-    "homepage": false,
-    "badge": "Simulation",
-    "cover": "",
-    "coverKind": "plain",
-    "figures": [],
-    "theme": "safety",
-    "summary": "A Unity/Tuanjie emergency simulation integrating thermal-runaway progression, intervention, and pedestrian evacuation.",
-    "motivation": "Emergency evacuation decisions depend on local hazards and changing conditions that fixed scripts represent poorly.",
-    "problem": "How can simulated pedestrians choose context-aware actions while remaining connected to navigation and state transitions?",
-    "method": "Use an LLM-augmented multi-agent module to select actions from local hazards and drive Unity navigation and agent states.",
-    "hardware": [],
-    "software": ["Unity/Tuanjie", "Large language models", "Multi-agent simulation"],
-    "results": "Received First Prize in the 10th Central South University Virtual Simulation Design Competition.",
-    "artifacts": ["Interactive simulation"]
-  }
+    {
+      "slug": "autorole-tiny",
+      "title": "AutoRole-Tiny",
+      "subtitle": "Single-genome role differentiation for collective inference on MCU sensor swarms",
+      "status": "Active research · Manuscript in preparation",
+      "period": "Jul 2026 — Present",
+      "repository": "",
+      "featured": true,
+      "homepage": true,
+      "badge": "Distributed TinyML",
+      "cover": "/uploads/projects/autorole-tiny.png",
+      "coverKind": "image",
+      "coverAlt": "AutoRole-Tiny system architecture diagram",
+      "coverCaption": "",
+      "figures": [],
+      "theme": "distributed",
+      "summary": "A decentralized TinyML system that enables homogeneous nRF52840 nodes to adapt sensing, relay, reporting, and sleep roles from local observations.",
+      "motivation": "Homogeneous MCU swarms must adapt their responsibilities under changing sensing, communication, and energy conditions without centralized coordination.",
+      "problem": "How can a single compact policy produce complementary node roles while remaining deployable on resource-constrained hardware?",
+      "method": "Use fixed-size mailboxes and permutation-invariant neighbor aggregation, supported by a PyTorch-to-C++ INT8 deployment workflow.",
+      "hardware": [
+        "nRF52840",
+        "PPK2"
+      ],
+      "software": [
+        "Zephyr RTOS",
+        "Bluetooth Low Energy",
+        "PyTorch",
+        "C/C++",
+        "INT8"
+      ],
+      "results": "Quantization consistency, latency, Flash/RAM use, and GPIO-triggered energy are being evaluated on physical nodes.",
+      "artifacts": [
+        "SenSys 2027 manuscript in preparation"
+      ]
+    },
+    {
+      "slug": "efficient-npu-runtime",
+      "title": "Efficient NPU Inference Runtime",
+      "subtitle": "AI infrastructure for resource-constrained smart-glasses workloads",
+      "status": "Concluded Oct 2026 · Huawei–University of Macau Joint Research Project",
+      "period": "Sep 2026 — Oct 2026",
+      "repository": "",
+      "featured": true,
+      "homepage": false,
+      "badge": "AI Infrastructure",
+      "cover": "/uploads/projects/npu-testbed-architecture.png",
+      "coverKind": "image",
+      "coverAlt": "Real-time Ethos-U system architecture from the supplied testbed overview",
+      "coverCaption": "Ethos-U testbed architecture",
+      "figures": [],
+      "theme": "distributed",
+      "summary": "Runtime and deployment research spanning ONNX graph execution, NPU backend integration, tensor memory planning, scheduling, and end-to-end profiling.",
+      "motivation": "Wearable AI systems require useful models to run within tight memory, latency, and energy constraints.",
+      "problem": "How can model graphs be mapped, scheduled, and profiled efficiently across constrained NPU-backed smart-glasses platforms?",
+      "method": "Analyze ONNX execution, backend integration, tensor lifetimes, runtime scheduling, and system-level bottlenecks while supporting deployment and optimization work with University of Macau master's students.",
+      "hardware": [
+        "NPU-enabled smart glasses"
+      ],
+      "software": [
+        "ONNX",
+        "NPU backend integration",
+        "Tensor memory planning",
+        "Runtime scheduling"
+      ],
+      "results": "Contributed to model deployment and systems optimization during September–October 2026.",
+      "artifacts": [
+        "Huawei–University of Macau joint research project"
+      ]
+    },
+    {
+      "slug": "fireguard",
+      "title": "FireGuard",
+      "subtitle": "Multimodal fire-risk early warning and intervention",
+      "status": "Completed research project · Patent accepted by CNIPA",
+      "period": "Mar 2025 — Jun 2026",
+      "repository": "",
+      "featured": true,
+      "homepage": false,
+      "badge": "Safety Systems",
+      "cover": "",
+      "coverKind": "plain",
+      "figures": [],
+      "theme": "safety",
+      "summary": "A Jetson Nano and ESP32 system for multimodal fire-risk detection and intervention in underground electric-vehicle charging environments.",
+      "motivation": "Early fire-risk signals are heterogeneous and difficult to identify reliably with a single sensing modality.",
+      "problem": "How can thermal and environmental signals be combined for timely edge-assisted warning and intervention?",
+      "method": "Fuse thermal, gas, and flame sensing in an edge-device architecture and evaluate distributed decisions through a hardware-in-the-loop testbed.",
+      "hardware": [
+        "Jetson Nano",
+        "ESP32",
+        "Thermal camera",
+        "Gas sensor",
+        "Flame sensor"
+      ],
+      "software": [
+        "Multimodal fusion",
+        "Edge inference",
+        "Hardware-in-the-loop testing"
+      ],
+      "results": "Completed with an Excellent rating under the National Undergraduate Innovation Program; produced a first-listed-inventor patent application.",
+      "artifacts": [
+        "CNIPA invention patent application 202610514577.7"
+      ]
+    },
+    {
+      "slug": "driver-monitoring",
+      "title": "Multimodal Driver Fatigue and Distraction Monitoring",
+      "subtitle": "Multimodal driver-state understanding for transportation safety",
+      "status": "Active project · Patent accepted by CNIPA",
+      "period": "Jan 2026 — Present",
+      "repository": "",
+      "featured": true,
+      "homepage": false,
+      "badge": "Multimodal Sensing",
+      "cover": "",
+      "coverKind": "plain",
+      "figures": [],
+      "theme": "perception",
+      "summary": "A driver-state monitoring framework combining visual, audio and speech, and smoking-related gas or smoke cues.",
+      "motivation": "Fatigue and distraction manifest differently across drivers and operating conditions, making single-modality systems brittle.",
+      "problem": "How can heterogeneous in-cabin signals be verified over time and fused into practical graded warnings?",
+      "method": "Combine temporal verification, risk-score fusion, and graded warning logic across visual, audio, and environmental signals.",
+      "hardware": [
+        "Camera",
+        "Microphone",
+        "Gas and smoke sensors"
+      ],
+      "software": [
+        "Computer vision",
+        "Audio sensing",
+        "Temporal verification",
+        "Risk-score fusion"
+      ],
+      "results": "Produced a Chinese invention patent application as second-listed co-inventor; fast pre-examination passed.",
+      "artifacts": [
+        "CNIPA invention patent application 202611195180.2"
+      ]
+    },
+    {
+      "slug": "satom",
+      "title": "SAtom: Swarms as Tools for Object Manipulation",
+      "subtitle": "Collective virtual end-effectors for feedback-driven swarm control",
+      "status": "Submitted to IEEE ICRA 2027",
+      "period": "Jul 2026 — Present",
+      "repository": "",
+      "featured": true,
+      "homepage": true,
+      "badge": "Robot Swarms",
+      "cover": "/uploads/projects/satom-in-action.png",
+      "coverKind": "paper-action",
+      "coverAlt": "SAtom manuscript figure showing physical robot swarms performing manipulation tasks",
+      "coverCaption": "SAtom manuscript · physical trials",
+      "figures": [
+        {
+          "src": "/uploads/projects/satom-in-action.png",
+          "caption": "Fig. 1 · SAtom in action across physical manipulation tasks.",
+          "kind": "satom-action"
+        },
+        {
+          "src": "/uploads/projects/satom-system-overview.png",
+          "caption": "Fig. 2 · Offline CVEE design and online feedback-driven swarm execution.",
+          "kind": "satom-overview"
+        }
+      ],
+      "theme": "distributed",
+      "summary": "A swarm manipulation system using collective virtual end-effectors for feedback-driven foundation-model control.",
+      "motivation": "Robot swarms can act as reconfigurable physical tools for manipulation beyond the capability of individual agents.",
+      "problem": "How can a foundation model command a swarm while physical feedback maintains accurate manipulation?",
+      "method": "Construct collective virtual end-effectors and close the loop with physical feedback during object placement.",
+      "hardware": [
+        "Robot swarm",
+        "Physical testbed"
+      ],
+      "software": [
+        "Foundation-model control",
+        "Feedback control"
+      ],
+      "results": "Achieved 89.2% success and 10.4 mm mean placement error across 120 physical trials.",
+      "artifacts": [
+        "IEEE ICRA 2027 submission"
+      ]
+    },
+    {
+      "slug": "rk3568-fastener-inspection",
+      "title": "RK3568 Edge Vision System for Oriented Fastener Inspection",
+      "subtitle": "INT8 oriented-object detection on an embedded edge platform",
+      "status": "Competition project",
+      "period": "Jul 2026",
+      "repository": "",
+      "featured": false,
+      "homepage": false,
+      "badge": "Edge Vision",
+      "cover": "",
+      "coverKind": "plain",
+      "figures": [],
+      "theme": "perception",
+      "summary": "A 13-class YOLOv8s-OBB inspection system deployed with INT8 RKNN inference on QSM368ZP-WF/RK3568.",
+      "motivation": "Industrial fastener inspection requires accurate orientation-aware detection under edge-computing constraints.",
+      "problem": "How can an oriented detector retain accuracy after conversion and quantization for RK3568 deployment?",
+      "method": "Build reproducible calibration, RKNN conversion, board testing, and log-audit tooling for deployment validation.",
+      "hardware": [
+        "QSM368ZP-WF",
+        "RK3568"
+      ],
+      "software": [
+        "YOLOv8s-OBB",
+        "RKNN",
+        "INT8 inference"
+      ],
+      "results": "Achieved 99.1% mAP@50 and 94.7% mAP@50–95; audited hard cases across 20 inference logs.",
+      "artifacts": [
+        "9th National Embedded Chip and System Design Competition"
+      ]
+    },
+    {
+      "slug": "llm-emergency-evacuation",
+      "title": "LLM-Augmented Multi-Agent Emergency Evacuation Simulation",
+      "subtitle": "Hazard-aware pedestrian decisions in EV charging garages",
+      "status": "Completed · First Prize",
+      "period": "Mar 2026 — May 2026",
+      "repository": "",
+      "featured": false,
+      "homepage": false,
+      "badge": "Simulation",
+      "cover": "",
+      "coverKind": "plain",
+      "figures": [],
+      "theme": "safety",
+      "summary": "A Unity/Tuanjie emergency simulation integrating thermal-runaway progression, intervention, and pedestrian evacuation.",
+      "motivation": "Emergency evacuation decisions depend on local hazards and changing conditions that fixed scripts represent poorly.",
+      "problem": "How can simulated pedestrians choose context-aware actions while remaining connected to navigation and state transitions?",
+      "method": "Use an LLM-augmented multi-agent module to select actions from local hazards and drive Unity navigation and agent states.",
+      "hardware": [],
+      "software": [
+        "Unity/Tuanjie",
+        "Large language models",
+        "Multi-agent simulation"
+      ],
+      "results": "Received First Prize in the 10th Central South University Virtual Simulation Design Competition.",
+      "artifacts": [
+        "Interactive simulation"
+      ]
+    }
   ]
 }

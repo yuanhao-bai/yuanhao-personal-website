@@ -9,6 +9,15 @@
     "featured": true
   },
   {
+    "date": "2026-10",
+    "displayDate": "October 2026",
+    "year": 2026,
+    "type": "Research",
+    "title": "Concluded work on the Huawei–University of Macau joint research project",
+    "description": "Efficient NPU inference and deployment for resource-constrained devices.",
+    "featured": true
+  },
+  {
     "date": "2026-09",
     "displayDate": "September 2026",
     "year": 2026,
